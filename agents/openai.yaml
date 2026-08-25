@@ -1,0 +1,4 @@
+interface:
+  display_name: "论文发布会叙事"
+  short_description: "围绕最强证据重构论文主张、叙事结构与实验组织方式"
+  default_prompt: "使用 $paper-launch-narrative 审视并重构这篇论文，突出最有发表价值且有证据支持的优势。"
